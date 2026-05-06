@@ -1,0 +1,27 @@
+#jumb{
+  margin: 30px;
+  padding: 0px;
+  position: absolute;
+  top: 80%;
+  left: 58%;
+  transition: 0.3s;
+  width: 120px;
+  height: 120px;
+}
+
+#jumb:active{
+  transform: scale(0.5);
+}
+
+
+#player{
+  width: 100px;
+  height: 100px;
+  border: 2px solid black;
+  border-radius: 20px;
+  background: red;
+  position: absolute;
+  top: 30%;
+  left: 30%;
+  transition: 0.3s;
+}
